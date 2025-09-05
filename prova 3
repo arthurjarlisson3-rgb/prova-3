@@ -1,0 +1,14 @@
+numeros = 7
+tentativas = 0
+limite = 3
+
+while tentativas < limite:
+    chute = int(input('tente adivinhar o número (entre 1 e 10):'))
+    tentativas += 1
+    if chute == numeros:
+        print('você acertou o número, PARABÉNS!!!')
+        break
+
+else:
+
+    print('suas tentativas acabaram. O número era', numeros)
